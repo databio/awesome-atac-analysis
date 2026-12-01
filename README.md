@@ -23,15 +23,18 @@ A collection of tools for analysis of chromatin accessibility data.
 - [Cell Ranger ATAC](https://support.10xgenomics.com/single-cell-atac/software/pipelines/latest/what-is-cell-ranger-atac)
 - [CellOracle](https://github.com/morris-lab/CellOracle): Dissecting cell identity via network inference and in silico gene perturbation analysis using single-cell ATAC-seq and RNA-seq data
 - [CellSpace](https://github.com/zakieh-tayyebi/CellSpace): Scalable sequence-informed embedding of single-cell ATAC-seq data
+- [ChromFound](https://github.com/SAIS-LifeScience/ChromFound): Genome-wide foundation model for single-cell chromatin accessibility data, with cell embedding and cell type annotation
 - [ChromSCape](https://bioconductor.org/packages/release/bioc/html/ChromSCape.html): Analysis of single-cell epigenomics datasets with a Shiny App
 - [chromVAR](https://github.com/GreenleafLab/chromVAR)
 - [Cicero](https://cole-trapnell-lab.github.io/cicero-release/)
 - [CIRCE](https://github.com/cantinilab/Circe): Scalable Python package to infer co-accessibility networks and predict cis-regulatory DNA interactions from single-cell ATAC-seq data
 - [cisTopic](https://github.com/aertslab/cisTopic)
+- [CLM-Access](https://github.com/HIM-AIM/CLM-Access): Specialized transformer foundation model for high-dimensional single-cell ATAC-seq analysis, with batch correction, cell type annotation, and RNA expression prediction
 - [CREsted](https://github.com/aertslab/CREsted): Python package for training sequence-based deep learning models on scATAC-seq data to capture enhancer code and design cell-type-specific sequences
 - [destin](https://github.com/urrutiag/destin)
 - [Dictys](https://github.com/pinellolab/dictys): Dynamic gene regulatory network reconstruction from single-cell RNA-seq and ATAC-seq data
 - [epiAneufinder](https://github.com/colomemaria/epiAneufinder): R package to identify copy number alterations from single-cell ATAC-seq data
+- [EpiFoundation](https://github.com/UCSC-VLAA/EpiFoundation): Foundation model for single-cell ATAC-seq that aligns peaks to genes using paired scRNA-seq during pre-training
 - [epiregulon](https://bioconductor.org/packages/release/bioc/html/epiregulon.html): Gene regulatory network inference from single-cell epigenomic data
 - [epiScanpy](https://github.com/colomemaria/epiScanpy)
 - [FigR](https://github.com/buenrostrolab/FigR): Functional inference of gene regulation using single-cell chromatin accessibility and gene expression data
