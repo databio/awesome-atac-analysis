@@ -33,6 +33,7 @@ A collection of tools for analysis of chromatin accessibility data.
 - [CREsted](https://github.com/aertslab/CREsted): Python package for training sequence-based deep learning models on scATAC-seq data to capture enhancer code and design cell-type-specific sequences
 - [destin](https://github.com/urrutiag/destin)
 - [Dictys](https://github.com/pinellolab/dictys): Dynamic gene regulatory network reconstruction from single-cell RNA-seq and ATAC-seq data
+- [EpiAgent](https://github.com/xy-chen16/EpiAgent): Foundation model pretrained on large-scale scATAC-seq data for cell embedding, annotation, imputation and perturbation prediction
 - [epiAneufinder](https://github.com/colomemaria/epiAneufinder): R package to identify copy number alterations from single-cell ATAC-seq data
 - [EpiFoundation](https://github.com/UCSC-VLAA/EpiFoundation): Foundation model for single-cell ATAC-seq that aligns peaks to genes using paired scRNA-seq during pre-training
 - [epiregulon](https://bioconductor.org/packages/release/bioc/html/epiregulon.html): Gene regulatory network inference from single-cell epigenomic data
