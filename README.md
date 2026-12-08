@@ -33,13 +33,12 @@ A collection of tools for analysis of chromatin accessibility data.
 - [CREsted](https://github.com/aertslab/CREsted): Python package for training sequence-based deep learning models on scATAC-seq data to capture enhancer code and design cell-type-specific sequences
 - [destin](https://github.com/urrutiag/destin)
 - [Dictys](https://github.com/pinellolab/dictys): Dynamic gene regulatory network reconstruction from single-cell RNA-seq and ATAC-seq data
-- [EpiAgent](https://github.com/xy-chen16/EpiAgent): Foundation model for single-cell epigenomic data that encodes chromatin accessibility profiles for cell embedding and analysis
+- [EpiAgent](https://github.com/xy-chen16/EpiAgent): Foundation model pretrained on large-scale scATAC-seq data for cell embedding, annotation, imputation and perturbation prediction
 - [epiAneufinder](https://github.com/colomemaria/epiAneufinder): R package to identify copy number alterations from single-cell ATAC-seq data
 - [EpiFoundation](https://github.com/UCSC-VLAA/EpiFoundation): Foundation model for single-cell ATAC-seq that aligns peaks to genes using paired scRNA-seq during pre-training
 - [epiregulon](https://bioconductor.org/packages/release/bioc/html/epiregulon.html): Gene regulatory network inference from single-cell epigenomic data
 - [epiScanpy](https://github.com/colomemaria/epiScanpy)
 - [FigR](https://github.com/buenrostrolab/FigR): Functional inference of gene regulation using single-cell chromatin accessibility and gene expression data
-- [GATAC](https://github.com/scverse/gatac): GPU-accelerated single-cell ATAC-seq analysis, from fragment files to peaks, clusters, motifs and footprints
 - [gchromVAR](https://github.com/caleblareau/gchromVAR): Cell type specific enrichments using finemapped variants and quantitative epigenetic data
 - [GRaNIE](https://bioconductor.org/packages/release/bioc/html/GRaNIE.html): Reconstruction of cell type-specific gene regulatory networks using chromatin accessibility and RNA-seq data
 - [MAESTRO](https://github.com/liulab-dfci/MAESTRO): Model-based Analysis of Single-cell Transcriptome and Regulome
