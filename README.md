@@ -95,6 +95,7 @@ A collection of tools for analysis of chromatin accessibility data.
 - [PEPATAC](http://pepatac.databio.org/en/latest/)
 - [PUMATAC](https://github.com/aertslab/PUMATAC): Pipeline for Universal Mapping of ATAC-seq data across multiple single-cell technologies
 - [pyflow-atacseq](https://github.com/crazyhottommy/pyflow-ATACseq)
+- [scATACpipe](https://github.com/hukai916/scATACpipe): Nextflow pipeline for single-cell ATAC-seq preprocessing, clustering, and trajectory analysis, with an all-in-one HTML report
 - [seq2science](https://github.com/vanheeringen-lab/seq2science)
 - [snakePipes ATAC-seq](https://snakepipes.readthedocs.io/en/latest/content/workflows/ATAC-seq.html)
 
