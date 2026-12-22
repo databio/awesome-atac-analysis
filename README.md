@@ -55,13 +55,16 @@ A collection of tools for analysis of chromatin accessibility data.
 - [scABC - single cell Accessibility Based Clustering](https://github.com/SUwonglab/scABC)
 - [scAI - single cell Aggregation and Integration method for analyzing single cell multi-omics data](https://github.com/amsszlh/scAI)
 - [SCALE](https://github.com/jsxlei/SCALE)
+- [SCARlink](https://github.com/snehamitra/SCARlink): Predicts gene expression from chromatin accessibility and links enhancers to target genes using single-cell multiome ATAC and RNA data
 - [SCATE](https://github.com/zji90/SCATE)
 - [Scasat (single-cell ATAC-seq analysis tool)](https://github.com/ManchesterBioinference/Scasat)
 - [scATAC-pro](https://www.biorxiv.org/content/10.1101/824326v1.abstract)
+- [scATAcat](https://github.com/aybugealtay/scATAcat): Cell type annotation for scATAC-seq data based on characterized bulk ATAC-seq data
 - [scBasset](https://github.com/calico/scBasset): sequence-based modeling of single-cell ATAC-seq using convolutional neural networks
 - [scDblFinder](https://bioconductor.org/packages/release/bioc/html/scDblFinder.html): Detection and handling of doublets/multiplets in single-cell sequencing data, including single-cell ATAC-seq
 - [SCAVENGE](https://github.com/sankaranlab/SCAVENGE): Single Cell Analysis of Variant Enrichment through Network Propagation across Gel-like Network Embeddings
 - [sc-compReg](https://github.com/SUwonglab/sc-compReg)
+- [scDIFF](https://github.com/haoyu-wangg/scDIFF): Automatic cell type annotation for scATAC-seq data using bulk genomic and epigenomic information in a diffusive transformer
 - [SCENIC+](https://github.com/aertslab/scenicplus): python package to build gene regulatory networks using single-cell chromatin accessibility (scATAC-seq) data
 - [SCENT](https://github.com/immunogenomics/SCENT): Single-cell enhancer target gene mapping using multimodal single-cell ATAC-seq and RNA-seq data
 - [scGLUE](https://github.com/gao-lab/GLUE): Graph-linked unified embedding for single-cell multi-omics data integration and regulatory inference
