@@ -8,6 +8,7 @@ A collection of tools for analysis of chromatin accessibility data.
 - [ATAqC](https://github.com/kundajelab/ataqc)
 - [ataqv](https://github.com/ParkerLab/ataqv)
 - [EpiCompare](https://bioconductor.org/packages/release/bioc/html/EpiCompare.html): Quality control, comparison, and benchmarking of epigenomic datasets
+- [PEAKQC](https://github.com/loosolab/PEAKQC): Periodicity-based quality control scoring of single-cell ATAC-seq cells from fragment length distributions
 
 ## Single-cell
 
@@ -60,6 +61,7 @@ A collection of tools for analysis of chromatin accessibility data.
 - [Scasat (single-cell ATAC-seq analysis tool)](https://github.com/ManchesterBioinference/Scasat)
 - [scATAC-pro](https://www.biorxiv.org/content/10.1101/824326v1.abstract)
 - [scATAcat](https://github.com/aybugealtay/scATAcat): Cell type annotation for scATAC-seq data based on characterized bulk ATAC-seq data
+- [scATAnno](https://github.com/Yijia-Jiang/scATAnno-main): Automated cell type annotation for scATAC-seq data that uses peaks directly, with uncertainty scores for cell types absent from the reference
 - [scBasset](https://github.com/calico/scBasset): sequence-based modeling of single-cell ATAC-seq using convolutional neural networks
 - [scDblFinder](https://bioconductor.org/packages/release/bioc/html/scDblFinder.html): Detection and handling of doublets/multiplets in single-cell sequencing data, including single-cell ATAC-seq
 - [SCAVENGE](https://github.com/sankaranlab/SCAVENGE): Single Cell Analysis of Variant Enrichment through Network Propagation across Gel-like Network Embeddings
